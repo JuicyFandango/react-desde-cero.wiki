@@ -1,7 +1,7 @@
 # React-desde-cero
 Proyecto básico con funciones principales para comenzar en el mundo de React.
 
-# Preparación inicial
+## Preparación inicial
 Para crear nuestra aplicación debemos instalar ‘create-react-app’. Esto nos permite generar toda la base de un proyecto React.
 
 *También se puede generar manualmente, pero tendríamos que utilizar otras herramientas como por ejemplo webpack para generar nuestros archivos.*
@@ -22,7 +22,7 @@ Para crear nuestra aplicación debemos instalar ‘create-react-app’. Esto nos
 
 `npm start`
 
-# Base para proyecto de ejemplo
+## Base para proyecto de ejemplo
 - Base react	: https://facebook.github.io/react/ 
 
 - Api Star Wars 	: https://swapi.co/
